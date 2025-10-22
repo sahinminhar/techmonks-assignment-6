@@ -1,0 +1,11 @@
+body {
+  font-family: "Poppins", sans-serif;
+}
+.btn-border {
+  border-color: #d0b200;
+  color: #d0b200;
+}
+.btn-border:hover {
+  background-color: #d0b200;
+  color: white;
+}
